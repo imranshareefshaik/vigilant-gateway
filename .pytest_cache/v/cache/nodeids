@@ -1,0 +1,5 @@
+[
+  "tests/test_gateway.py::test_mock_stripe_endpoint",
+  "tests/test_gateway.py::test_submit_transaction_missing_target_url",
+  "tests/test_gateway.py::test_submit_transaction_valid"
+]
