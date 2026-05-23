@@ -38,7 +38,7 @@ Follow these precise steps to get a fully working clone of this system running o
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/vigilant-gateway.git](https://github.com/YOUR_USERNAME/vigilant-gateway.git)
+git clone https://github.com/imranshareefshaik/vigilant-gateway.git
 cd vigilant-gateway
 
 ### STEP-2
